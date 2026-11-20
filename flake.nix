@@ -7,6 +7,16 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # Последние стабильные релизы GitHub-приложений (pkgs/github-apps).
+    sculptforge-release = {
+      url = "file+https://api.github.com/repos/islandmed/SculptForge/releases/latest";
+      flake = false;
+    };
+    texturecraft-release = {
+      url = "file+https://api.github.com/repos/storytold/texturecraft/releases/latest";
+      flake = false;
+    };
   };
 
   outputs =

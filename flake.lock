@@ -39,7 +39,33 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "sculptforge-release": "sculptforge-release",
+        "texturecraft-release": "texturecraft-release"
+      }
+    },
+    "sculptforge-release": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-VOBwf0+0ZcokiPS5TPxDuWs6yYdt1WLANrv+Mey8K5Q=",
+        "type": "file",
+        "url": "https://api.github.com/repos/islandmed/SculptForge/releases/latest"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://api.github.com/repos/islandmed/SculptForge/releases/latest"
+      }
+    },
+    "texturecraft-release": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-ZQhLncx8D+26y26vGrXIaFYtGf+D7wpZnqm0VwJi8rM=",
+        "type": "file",
+        "url": "https://api.github.com/repos/storytold/texturecraft/releases/latest"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://api.github.com/repos/storytold/texturecraft/releases/latest"
       }
     }
   },
