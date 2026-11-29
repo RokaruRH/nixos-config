@@ -80,3 +80,8 @@
 - Нет: node, gh, lspci (pciutils), htop. Нужны разово → `nix shell nixpkgs#<pkg>`; нужны постоянно → предложи добавить в `modules/apps.nix`. Не `apt`/`pip install`/`npm -g`.
 - Прежде чем советовать утилиту, проверь `command -v`.
 - Windows-софт: только через Steam + Proton (proton-ge, Experimental); системного Wine нет.
+
+### Скриншоты
+- Скриншоты (приложения, окна, превью) сохраняй в папку `Reference/` в корне текущего проекта; нет папки — создай.
+  Не в `/tmp` и не в scratchpad: там они пропадают после перезагрузки.
+- Имя файла — по смыслу (`terrain-pbr.png`, `map-biomes.png`), а не `shot1.png`.
