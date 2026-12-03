@@ -8,13 +8,16 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Последние стабильные релизы GitHub-приложений (pkgs/github-apps).
+    # SHA256SUMS.txt последних стабильных релизов GitHub-приложений
+    # (pkgs/github-apps). Файл меняется только с выходом нового релиза,
+    # поэтому хеш в flake.lock стабилен (JSON из API менялся постоянно
+    # из-за download_count).
     sculptforge-release = {
-      url = "file+https://api.github.com/repos/islandmed/SculptForge/releases/latest";
+      url = "file+https://github.com/islandmed/SculptForge/releases/latest/download/SHA256SUMS.txt";
       flake = false;
     };
     texturecraft-release = {
-      url = "file+https://api.github.com/repos/storytold/texturecraft/releases/latest";
+      url = "file+https://github.com/storytold/texturecraft/releases/latest/download/SHA256SUMS.txt";
       flake = false;
     };
   };

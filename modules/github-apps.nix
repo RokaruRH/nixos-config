@@ -14,9 +14,9 @@ in
 {
   environment.systemPackages = builtins.attrValues apps;
 
-  # JSON релиза из flake.lock держим в closure системы: в нём есть
-  # меняющийся download_count, и после GC повторное скачивание дало бы
-  # NAR hash mismatch.
+  # SHA256SUMS.txt из flake.lock держим в closure системы: URL указывает на
+  # «latest», и если после GC уже вышел новый релиз, повторное скачивание
+  # дало бы NAR hash mismatch.
   system.extraDependencies = [
     inputs.sculptforge-release
     inputs.texturecraft-release

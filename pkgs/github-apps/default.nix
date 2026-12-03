@@ -1,8 +1,8 @@
 # AppImage-приложения из GitHub Releases.
-# Каждое — вход flake (flake.nix) с JSON последнего стабильного релиза
-# (api.github.com/.../releases/latest: без draft и prerelease).
-# `nix flake update` обновляет этот JSON в flake.lock → новая версия,
-# URL и sha256 (поле digest ассета) берутся из него.
+# Каждое — вход flake (flake.nix) с SHA256SUMS.txt последнего стабильного
+# релиза (github.com/<repo>/releases/latest/download/SHA256SUMS.txt).
+# `nix flake update` обновляет его в flake.lock → имя ассета (из него
+# версия), sha256 и URL берутся из этого файла.
 {
   pkgs,
   lib,
@@ -11,29 +11,45 @@
 let
   apps = {
     sculptforge = {
-      release = inputs.sculptforge-release;
-      asset = "SculptForge-.*-x86_64\\.AppImage";
+      repo = "islandmed/SculptForge";
+      sums = inputs.sculptforge-release;
+      # группа 1 — версия
+      asset = "SculptForge-([0-9][^-]*)-x86_64\\.AppImage";
     };
     texturecraft = {
-      release = inputs.texturecraft-release;
-      asset = "texturecraft-.*-linux-x86_64\\.AppImage";
+      repo = "storytold/texturecraft";
+      sums = inputs.texturecraft-release;
+      asset = "texturecraft-([0-9][^-]*)-linux-x86_64\\.AppImage";
     };
   };
+
+  # Строки вида "<sha256>  <имя>" (или "<sha256> *<имя>").
+  parseSums =
+    file:
+    lib.concatMap (
+      line:
+      let
+        m = builtins.match "([0-9a-f]{64}) [ *](.+)" line;
+      in
+      lib.optional (m != null) {
+        sha256 = builtins.elemAt m 0;
+        name = builtins.elemAt m 1;
+      }
+    ) (lib.splitString "\n" (builtins.readFile file));
 
   mkApp =
     pname: a:
     let
-      rel = lib.importJSON a.release;
-      matches = lib.filter (x: builtins.match a.asset x.name != null) rel.assets;
+      matches = lib.filter (x: builtins.match a.asset x.name != null) (parseSums a.sums);
       file =
         if matches == [ ] then
-          throw "${pname}: в релизе ${rel.tag_name} нет ассета ${a.asset}"
+          throw "${pname}: в SHA256SUMS.txt последнего релиза нет ассета ${a.asset}"
         else
           builtins.head matches;
-      version = lib.removePrefix "v" rel.tag_name;
+      version = builtins.head (builtins.match a.asset file.name);
       src = pkgs.fetchurl {
-        url = file.browser_download_url;
-        sha256 = lib.removePrefix "sha256:" file.digest;
+        url = "https://github.com/${a.repo}/releases/download/v${version}/${file.name}";
+        inherit (file) sha256;
       };
       contents = pkgs.appimageTools.extract { inherit pname version src; };
     in
@@ -50,7 +66,7 @@ let
       '';
 
       meta = {
-        homepage = rel.html_url;
+        homepage = "https://github.com/${a.repo}";
         platforms = [ "x86_64-linux" ];
         mainProgram = pname;
       };

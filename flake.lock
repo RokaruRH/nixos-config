@@ -47,25 +47,25 @@
     "sculptforge-release": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-VOBwf0+0ZcokiPS5TPxDuWs6yYdt1WLANrv+Mey8K5Q=",
+        "narHash": "sha256-5o74GwurKs2SQvK5MkjfD1iQzWfOYzh+eNC1O2GpcFo=",
         "type": "file",
-        "url": "https://api.github.com/repos/islandmed/SculptForge/releases/latest"
+        "url": "https://github.com/islandmed/SculptForge/releases/latest/download/SHA256SUMS.txt"
       },
       "original": {
         "type": "file",
-        "url": "https://api.github.com/repos/islandmed/SculptForge/releases/latest"
+        "url": "https://github.com/islandmed/SculptForge/releases/latest/download/SHA256SUMS.txt"
       }
     },
     "texturecraft-release": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-ZQhLncx8D+26y26vGrXIaFYtGf+D7wpZnqm0VwJi8rM=",
+        "narHash": "sha256-yjNueRF2FqxmSyke1TxZTHb04y1AhXx6/yyPh6ms9C4=",
         "type": "file",
-        "url": "https://api.github.com/repos/storytold/texturecraft/releases/latest"
+        "url": "https://github.com/storytold/texturecraft/releases/latest/download/SHA256SUMS.txt"
       },
       "original": {
         "type": "file",
-        "url": "https://api.github.com/repos/storytold/texturecraft/releases/latest"
+        "url": "https://github.com/storytold/texturecraft/releases/latest/download/SHA256SUMS.txt"
       }
     }
   },
