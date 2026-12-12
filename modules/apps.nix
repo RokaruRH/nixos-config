@@ -31,7 +31,7 @@
     obs-studio
 
   # Art
-    pureref
+    #pureref
     blender
     aseprite
     gimp
@@ -40,9 +40,11 @@
   #Soc Media
     google-chrome
     telegram-desktop
+    discord
 
   #Game Engine
     #unityhub
+    godot
 
 
   #code editor

@@ -6,7 +6,8 @@
     "dark": "Ayu Dark"
   },
   "project_panel": {
-    "dock": "left"
+    "dock": "left",
+    "hide_gitignore": false
   },
   "outline_panel": {
     "dock": "left"

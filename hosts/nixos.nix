@@ -10,7 +10,10 @@
     ../modules/apps.nix
     ../modules/optfine.nix
     ../modules/github-apps.nix
+    ../modules/local-apps.nix
 
     ./hardware-configuration.nix
   ];
+
+  localApps.ownRealEngine.enable = true;
 }

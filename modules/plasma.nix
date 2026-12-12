@@ -20,6 +20,7 @@
     khelpcenter
     qrca
     discover
+    plasma-workspace-wallpapers
   ];
 
   # KMail, Kontact, Merkuro, Akonadi
