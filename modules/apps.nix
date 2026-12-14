@@ -36,6 +36,7 @@
     aseprite
     gimp
     plasticity
+    librecad
 
   #Soc Media
     google-chrome
