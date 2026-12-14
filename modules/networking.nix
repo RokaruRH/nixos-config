@@ -16,4 +16,5 @@
       allowedUDPPorts = [ ];
     };
   };
+  services.mullvad-vpn.enable = true;
 }
