@@ -2,10 +2,7 @@
 {
   networking = {
     hostName = "nixos";
-    networkmanager = {
-      enable = true;
-      dns = "none";
-    };
+    networkmanager.enable = true;
     nameservers = [
       "1.1.1.1"
       "1.0.0.1"
@@ -16,5 +13,4 @@
       allowedUDPPorts = [ ];
     };
   };
-  services.mullvad-vpn.enable = true;
 }

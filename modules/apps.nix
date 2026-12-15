@@ -43,6 +43,9 @@
     telegram-desktop
     discord
 
+  #VPN
+    protonvpn-gui
+
   #Game Engine
     #unityhub
     godot
