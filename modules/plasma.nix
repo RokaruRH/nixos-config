@@ -19,6 +19,7 @@
     gwenview
     khelpcenter
     qrca
+    elisa # заменён Techno Player (modules/player.nix)
     discover
     plasma-workspace-wallpapers
   ];

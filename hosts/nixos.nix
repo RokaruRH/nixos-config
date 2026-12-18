@@ -11,6 +11,7 @@
     ../modules/optfine.nix
     ../modules/github-apps.nix
     ../modules/local-apps.nix
+    ../modules/player.nix
 
     ./hardware-configuration.nix
   ];

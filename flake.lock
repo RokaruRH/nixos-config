@@ -41,6 +41,7 @@
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "sculptforge-release": "sculptforge-release",
+        "techno-player": "techno-player",
         "texturecraft-release": "texturecraft-release"
       }
     },
@@ -54,6 +55,23 @@
       "original": {
         "type": "file",
         "url": "https://github.com/islandmed/SculptForge/releases/latest/download/SHA256SUMS.txt"
+      }
+    },
+    "techno-player": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797624514,
+        "narHash": "sha256-6uqCrlOFiMItBIiXo7Vf8L7qyZ4nSsHmhNQ2zHFn//U=",
+        "ref": "Player",
+        "rev": "afac43e631de3a0830a76a985234700791bd603c",
+        "revCount": 274,
+        "type": "git",
+        "url": "file:///home/rokaru/Apps/Techno-Studio-Lite"
+      },
+      "original": {
+        "ref": "Player",
+        "type": "git",
+        "url": "file:///home/rokaru/Apps/Techno-Studio-Lite"
       }
     },
     "texturecraft-release": {

@@ -20,6 +20,12 @@
       url = "file+https://github.com/storytold/texturecraft/releases/latest/download/SHA256SUMS.txt";
       flake = false;
     };
+
+    # Techno Player: ветка Player локального репозитория (modules/player.nix).
+    techno-player = {
+      url = "git+file:///home/rokaru/Apps/Techno-Studio-Lite?ref=Player";
+      flake = false;
+    };
   };
 
   outputs =
