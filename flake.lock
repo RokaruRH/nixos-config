@@ -60,11 +60,11 @@
     "techno-player": {
       "flake": false,
       "locked": {
-        "lastModified": 1797627311,
-        "narHash": "sha256-RcUo641y1/y+jEvzEIcYni/L1eeNzojj3dI17ZzB7pA=",
+        "lastModified": 1797628004,
+        "narHash": "sha256-sBLq/9z5AU3BadBWoguafmLRclqamRnVo+fp2MeGguc=",
         "ref": "Player",
-        "rev": "28b98cc0a5fd7eec3795b5888940dd300926fd62",
-        "revCount": 276,
+        "rev": "79ef3052adc4e833e9e70c8d35ccff82da238e0b",
+        "revCount": 277,
         "type": "git",
         "url": "file:///home/rokaru/Apps/Techno-Studio-Lite"
       },
