@@ -48,7 +48,6 @@
 
   #Game Engine
     #unityhub
-    godot
 
 
   #code editor
