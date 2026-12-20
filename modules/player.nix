@@ -15,12 +15,9 @@ in
     config.safe.directory = [ "/home/rokaru/Apps/Techno-Studio-Lite" ];
   };
 
-  # Аудиофайлы открываются в нём.
+  # MP3-файлы открываются в нём (WAV плеер не читает).
   xdg.mime.defaultApplications = {
     "audio/mpeg" = "techno-player.desktop";
     "audio/x-mp3" = "techno-player.desktop";
-    "audio/x-wav" = "techno-player.desktop";
-    "audio/wav" = "techno-player.desktop";
-    "audio/vnd.wave" = "techno-player.desktop";
   };
 }
