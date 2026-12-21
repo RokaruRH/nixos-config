@@ -19,6 +19,9 @@ let
     "Agents/skills/context7-mcp" = ".claude/skills/context7-mcp";
     "Agents/skills/plan-task" = ".claude/skills/plan-task";
     "Agents/skills/find-references" = ".claude/skills/find-references";
+    "Agents/skills/web-research" = ".claude/skills/web-research";
+    "Agents/skills/modular-programming" = ".claude/skills/modular-programming";
+    "Agents/skills/engine-docs" = ".claude/skills/engine-docs";
   };
 
   mkHomeDotsLinks = lib.mapAttrs' (src: target: {
