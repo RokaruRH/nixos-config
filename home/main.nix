@@ -22,6 +22,7 @@ let
     "Agents/skills/web-research" = ".claude/skills/web-research";
     "Agents/skills/modular-programming" = ".claude/skills/modular-programming";
     "Agents/skills/engine-docs" = ".claude/skills/engine-docs";
+    "Agents/skills/unslop" = ".claude/skills/unslop";
   };
 
   mkHomeDotsLinks = lib.mapAttrs' (src: target: {
