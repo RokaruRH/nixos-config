@@ -18,7 +18,5 @@ in
   # «latest», и если после GC уже вышел новый релиз, повторное скачивание
   # дало бы NAR hash mismatch.
   system.extraDependencies = [
-    inputs.sculptforge-release
-    inputs.texturecraft-release
   ];
 }

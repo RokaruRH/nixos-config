@@ -6,9 +6,4 @@
       proton-ge-bin
     ];
   };
-
-  environment.systemPackages = with pkgs; [
-    wineWow64Packages.stable
-    winetricks
-  ];
 }

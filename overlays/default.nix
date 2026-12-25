@@ -1,4 +1,4 @@
 [
   # (import ./blender.nix)
-  (import ./plasticity.nix)
+  (import ./claude-code.nix)
 ]

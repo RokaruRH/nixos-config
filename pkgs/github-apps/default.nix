@@ -10,17 +10,6 @@
 }:
 let
   apps = {
-    sculptforge = {
-      repo = "islandmed/SculptForge";
-      sums = inputs.sculptforge-release;
-      # группа 1 — версия
-      asset = "SculptForge-([0-9][^-]*)-x86_64\\.AppImage";
-    };
-    texturecraft = {
-      repo = "storytold/texturecraft";
-      sums = inputs.texturecraft-release;
-      asset = "texturecraft-([0-9][^-]*)-linux-x86_64\\.AppImage";
-    };
   };
 
   # Строки вида "<sha256>  <имя>" (или "<sha256> *<имя>").

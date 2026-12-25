@@ -2,4 +2,5 @@
 { pkgs }:
 {
   ownRealEngine = pkgs.callPackage ./ownrealengine { };
+  crylandGodot = pkgs.callPackage ./cryland-godot { };
 }

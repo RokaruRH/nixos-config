@@ -17,4 +17,5 @@
   ];
 
   localApps.ownRealEngine.enable = true;
+  localApps.crylandGodot.enable = true;
 }

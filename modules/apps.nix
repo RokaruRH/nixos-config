@@ -33,18 +33,15 @@
   # Art
     #pureref
     blender
-    aseprite
-    gimp
-    plasticity
     librecad
 
   #Soc Media
     google-chrome
     telegram-desktop
     discord
+    herdr-desktop
+    qbittorrent
 
-  #VPN
-    protonvpn-gui
 
   #Game Engine
     #unityhub
@@ -57,6 +54,7 @@
     obsidian
     glib # даёт `gio` — им Electron (Obsidian) переносит файлы в корзину
     claude-code
+
 
   #Git and remote safe
     git
