@@ -31,20 +31,16 @@
     obs-studio
 
   # Art
-    #pureref
-    blender
-    librecad
+    pureref
 
   #Soc Media
     google-chrome
     telegram-desktop
     discord
     herdr-desktop
-    qbittorrent
 
 
   #Game Engine
-    #unityhub
 
 
   #code editor
