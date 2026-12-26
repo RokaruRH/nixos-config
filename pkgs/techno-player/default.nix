@@ -38,7 +38,7 @@ rustPlatform.buildRustPackage {
     "techno-player"
   ];
   # Кнопка UPDATE пересобирает плеер отсюда (Player/update.sh → Player/bin) и перезапускается в новый бинарник.
-  env.TECHNO_PLAYER_SOURCE = "/home/rokaru/Apps/tsl-player/Player";
+  env.TECHNO_PLAYER_SOURCE = "/home/rokaru/Apps/Techno-Player/Player";
 
   # Тесты проекта идут в его репозитории (cargo test --workspace).
   doCheck = false;
