@@ -1,4 +1,4 @@
-# Techno Player — плеер винилов (WAV, MP3) из репозитория Techno-Studio-Lite, ветка Player.
+# Techno Player — плеер винилов (WAV, MP3) из репозитория Techno-Studio-Lite, ветка Feature.
 # Собирается только его пакет (-p techno-player); ярлык и иконка лежат в Player/assets/.
 {
   lib,
@@ -38,7 +38,7 @@ rustPlatform.buildRustPackage {
     "techno-player"
   ];
   # Кнопка UPDATE пересобирает плеер отсюда (Player/update.sh → Player/bin) и перезапускается в новый бинарник.
-  env.TECHNO_PLAYER_SOURCE = "/home/rokaru/Apps/Techno-Player/Player";
+  env.TECHNO_PLAYER_SOURCE = "/home/rokaru/Apps/Calipso/Techno-Studio-Lite/Player";
 
   # Тесты проекта идут в его репозитории (cargo test --workspace).
   doCheck = false;

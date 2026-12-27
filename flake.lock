@@ -46,18 +46,18 @@
     "techno-player": {
       "flake": false,
       "locked": {
-        "lastModified": 1797928510,
-        "narHash": "sha256-o51aJ6cKtt//Bc9kWMd/DFoq/qkJJXDVZS4E8mmtlVo=",
-        "ref": "Player",
-        "rev": "915178ec44eff240baee06cf5a0df838c48b8011",
-        "revCount": 282,
+        "lastModified": 1798283236,
+        "narHash": "sha256-MC9gBQ1miYDnSHRn4r05KIPz0C3bVjBsVsQfntGHlSA=",
+        "ref": "Feature",
+        "rev": "0b2e0d2a5ca35d8978e7fad1ac134f3e7183c811",
+        "revCount": 323,
         "type": "git",
-        "url": "file:///home/rokaru/Apps/Techno-Studio-Lite"
+        "url": "file:///home/rokaru/Apps/Calipso/Techno-Studio-Lite"
       },
       "original": {
-        "ref": "Player",
+        "ref": "Feature",
         "type": "git",
-        "url": "file:///home/rokaru/Apps/Techno-Studio-Lite"
+        "url": "file:///home/rokaru/Apps/Calipso/Techno-Studio-Lite"
       }
     }
   },

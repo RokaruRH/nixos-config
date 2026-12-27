@@ -8,9 +8,9 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # Techno Player: ветка Player локального репозитория (modules/player.nix).
+    # Techno Player: ветка Feature локального репозитория (modules/player.nix).
     techno-player = {
-      url = "git+file:///home/rokaru/Apps/Techno-Studio-Lite?ref=Player";
+      url = "git+file:///home/rokaru/Apps/Calipso/Techno-Studio-Lite?ref=Feature";
       flake = false;
     };
   };

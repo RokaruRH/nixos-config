@@ -1,6 +1,6 @@
 # Techno Player — музыкальный плеер вместо KDE Elisa (Elisa убран в plasma.nix).
-# Исходники: ветка Player репозитория ~/Apps/Techno-Studio-Lite (вход techno-player в flake.nix).
-# Новая версия: закоммитить в ветку Player, затем `nix flake update techno-player` и пересобрать систему.
+# Исходники: ветка Feature репозитория ~/Apps/Calipso/Techno-Studio-Lite (вход techno-player в flake.nix).
+# Новая версия: закоммитить в ветку Feature, затем `nix flake update techno-player` и пересобрать систему.
 { pkgs, inputs, ... }:
 let
   player = pkgs.callPackage ../pkgs/techno-player { src = inputs.techno-player; };
@@ -12,7 +12,7 @@ in
   # без исключения git отвечает «dubious ownership» и сборка падает с кодом 1.
   programs.git = {
     enable = true;
-    config.safe.directory = [ "/home/rokaru/Apps/Techno-Studio-Lite" ];
+    config.safe.directory = [ "/home/rokaru/Apps/Calipso/Techno-Studio-Lite" ];
   };
 
   # MP3-файлы открываются в нём (WAV плеер не читает).
