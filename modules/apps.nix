@@ -31,16 +31,7 @@
     obs-studio
 
   # Art
-    beeref # доска референсов (вместо PureRef: его загрузка в nixpkgs сломана)
-    # Ярлык в меню: в пакете nixpkgs его нет.
-    (makeDesktopItem {
-      name = "beeref";
-      desktopName = "BeeRef";
-      genericName = "Reference Image Viewer";
-      exec = "beeref";
-      icon = "${beeref.src}/beeref/assets/logo.png"; # из исходников: путь не зависит от версии Python
-      categories = [ "Graphics" "Viewer" ];
-    })
+
 
   #Soc Media
     google-chrome
