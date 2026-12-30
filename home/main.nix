@@ -15,9 +15,17 @@ let
     "lazygit" = ".config/lazygit";
     "git/.gitconfig" = ".gitconfig";
 
-    "claude/CLAUDE.md" = ".claude/CLAUDE.md";
+    "Agents/AGENTS.md" = [
+      ".config/opencode/AGENTS.md"
+      ".claude/CLAUDE.md"
+    ];
+    "Agents/rules" = [
+      ".agents/rules"
+      ".claude/rules"
+    ];
     "Agents/skills/context7-mcp" = ".claude/skills/context7-mcp";
     "Agents/skills/plan-task" = ".claude/skills/plan-task";
+    "Agents/skills/delegate" = ".claude/skills/delegate";
     "Agents/skills/find-references" = ".claude/skills/find-references";
     "Agents/skills/web-research" = ".claude/skills/web-research";
     "Agents/skills/modular-programming" = ".claude/skills/modular-programming";
@@ -25,10 +33,15 @@ let
     "Agents/skills/unslop" = ".claude/skills/unslop";
   };
 
-  mkHomeDotsLinks = lib.mapAttrs' (src: target: {
-    name = target;
-    value.source = config.lib.file.mkOutOfStoreSymlink "${home_dots}/${src}";
-  }) home_dots_symlinks;
+  mkHomeDotsLinks = lib.concatMapAttrs (
+    src: targets:
+    lib.listToAttrs (
+      map (target: {
+        name = target;
+        value.source = config.lib.file.mkOutOfStoreSymlink "${home_dots}/${src}";
+      }) (lib.toList targets)
+    )
+  ) home_dots_symlinks;
 in
 {
   imports = [

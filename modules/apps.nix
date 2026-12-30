@@ -31,7 +31,7 @@
     obs-studio
 
   # Art
-
+    aseprite
 
   #Soc Media
     google-chrome
