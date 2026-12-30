@@ -3,9 +3,9 @@ Claude Code. Пути
 
 В nixos-config (редактировать здесь):
 
-Правила по темам: /home/rokaru/nixos-config/home/Agents/rules
-Общий файл (пустой): /home/rokaru/nixos-config/home/Agents/AGENTS.md
-Скиллы: /home/rokaru/nixos-config/home/Agents/skills
+Правила по темам: /home/rokaru/nixos-config/home/agents/rules
+Общий файл (пустой): /home/rokaru/nixos-config/home/agents/AGENTS.md
+Скиллы: /home/rokaru/nixos-config/home/agents/skills
 Симлинки: /home/rokaru/nixos-config/home/main.nix
 
 
