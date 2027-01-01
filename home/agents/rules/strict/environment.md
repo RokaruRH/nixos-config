@@ -9,7 +9,7 @@
 - Ограничения: тяжёлые локальные LLM, CUDA и сборки, которым нужно много VRAM, здесь не потянут — так и говори, ищи лёгкие альтернативы. Следи за местом на диске (кэши, `/nix/store`).
 
 ### ОС
-- NixOS unstable (26.11), KDE Plasma 6 на Wayland, звук через PipeWire (pulse/jack/alsa).
+- NixOS unstable, KDE Plasma 6 на Wayland, звук через PipeWire (pulse/jack/alsa).
 - Shell: Fish (starship, zoxide). Раскладка us/ru.
 - Команды для пользователя — в синтаксисе Fish (`set -x VAR value`, не `export`; `and`/`or`, не `&&`/`||`).
 - Пути FHS (`/usr/bin/...`) на NixOS не работают — не полагайся на них. `nix-ld` включён (пустой список библиотек).
